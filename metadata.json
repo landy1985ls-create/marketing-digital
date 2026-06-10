@@ -1,0 +1,6 @@
+{
+  "name": "Sorriso que Transforma BI",
+  "description": "Plataforma de Business Intelligence para clínica odontológica - Insights de marketing, comercial, KPIs, e análise com Inteligência Artificial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
